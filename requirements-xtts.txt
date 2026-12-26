@@ -1,0 +1,12 @@
+# Direct runtime dependencies captured from the verified XTTS environment.
+# FFmpeg is an external system executable and is documented in README.md.
+TTS==0.21.3
+torch==2.5.1
+gradio==3.50.2
+pydub==0.25.1
+soundfile==0.13.1
+numpy==1.22.0
+pyloudnorm==0.1.1
+matplotlib==3.8.4
+rich==14.2.0
+watchdog==6.0.0

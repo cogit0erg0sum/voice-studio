@@ -1,0 +1,70 @@
+# Python and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+**/.venv/
+venv/
+env/
+/engines/
+
+# macOS and local editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Model weights, checkpoints, and caches
+checkpoints/
+checkpoints_v2/
+models/
+model_cache/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Private reference recordings and derived voice data
+/inputs/
+/references/
+local_inputs/
+private/
+processed/
+
+# Background music and local media
+/bgm/
+*.wav
+*.mp3
+*.m4a
+*.mpeg
+*.aiff
+*.aif
+*.flac
+*.ogg
+*.png
+
+# Generated audio, images, and temporary work products
+outputs/**
+!outputs/.gitkeep
+tmp/
+work/
+
+# Obsolete local experiments retained outside the public release
+/scripts/make_session_xtts.py
+/scripts/make_session_xtts_pure.py
+/scripts/make_session_xtts_pure2.py
+/scripts/test_refs_xtts.py
+/scripts/audio_analyzer.py
+/scripts/render_full.sh
+/scripts/runvoice.sh
